@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Log in to your Casa Familia account.">
+  <title>Login | Casa Familia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation bar (same on every page) -->
+  <header class="navbar">
+    <nav class="container" aria-label="Main">
+      <a class="logo" href="index.html">Casa <span>Familia</span></a>
+      <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="login.html" aria-current="page">Login</a></li>
+          <li><a href="logout.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="auth">
+      <div class="auth-box">
+        <h1>Welcome Back</h1>
+        <p>Log in to your Casa Familia account.</p>
+
+        <!-- Demo form: it only opens the Home page. The inputs have no "name"
+             attribute, so nothing typed is put in the address bar. For real
+             logins, use a server with method="post" and add name attributes. -->
+        <form action="index.html">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@example.com" autocomplete="email" required>
+
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="At least 8 characters" autocomplete="current-password" minlength="8" required>
+
+          <div class="form-row">
+            <label><input type="checkbox"> Remember me</label>
+            <a href="mailto:hello@casafamilia.example?subject=Password%20help">Forgot password?</a>
+          </div>
+
+          <button type="submit" class="btn btn-green">Log In</button>
+        </form>
+
+        <p class="small">Demo only: no account is checked or saved.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (same on every page) -->
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <h3>Casa Familia</h3>
+        <p>Home-style Filipino food at prices the whole family can enjoy.</p>
+      </div>
+      <div>
+        <h3>Visit Us</h3>
+        <address>123 Mabini Street, Barangay San Roque,<br>Quezon City, Metro Manila</address>
+        <p>Open daily, 9:00 AM &ndash; 9:00 PM</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Phone: <a href="tel:+639000000000">0900 000 0000</a><br>
+        Email: <a href="mailto:hello@casafamilia.example">hello@casafamilia.example</a></p>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Casa Familia. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
